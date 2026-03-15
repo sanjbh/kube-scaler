@@ -1,6 +1,6 @@
 // +kubebuilder:object:root=true
 // +kubebuilder:subresource:status
-x
+
 package v1alpha1
 
 import (
